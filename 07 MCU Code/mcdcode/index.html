@@ -92,7 +92,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#mcu-code" class="md-skip">
+        <a href="#board-3-force-sensing-node-firmware-description" class="md-skip">
           Skip to content
         </a>
       
@@ -881,6 +881,24 @@
         
       
       
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MCU Code
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
@@ -897,6 +915,191 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#purpose" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Purpose
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#hardware" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Hardware
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Hardware">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#analog-front-end" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Analog front end
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pins-used" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pins used
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#power-note" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Power note
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#peripheral-configuration" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Peripheral configuration
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-the-code-works" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How the code works
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="How the code works">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#interrupt-paced-main-loop" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Interrupt-paced main loop
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#initialisation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Initialisation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#main-loop" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Main loop
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#timing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Timing
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#why-vdd-as-the-adc-reference" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why VDD as the ADC reference
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#wire-protocol" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wire protocol
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#limitation-saturation-above-3000-counts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Limitation: saturation above ~3000 counts
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -995,6 +1198,180 @@
     
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#purpose" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Purpose
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#hardware" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Hardware
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Hardware">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#analog-front-end" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Analog front end
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pins-used" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pins used
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#power-note" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Power note
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#peripheral-configuration" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Peripheral configuration
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-the-code-works" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How the code works
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="How the code works">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#interrupt-paced-main-loop" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Interrupt-paced main loop
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#initialisation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Initialisation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#main-loop" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Main loop
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#timing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Timing
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#why-vdd-as-the-adc-reference" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why VDD as the ADC reference
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#wire-protocol" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wire protocol
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#limitation-saturation-above-3000-counts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Limitation: saturation above ~3000 counts
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -1066,6 +1443,245 @@
   
 
 
+<h1 id="board-3-force-sensing-node-firmware-description">Board 3 — Force Sensing Node: Firmware Description</h1>
+<p><strong>Team 104</strong>
+<strong>Target:</strong> PIC18F57Q43 Curiosity Nano · XC8 v3.10 · MCC Melody
+<strong>Source:</strong> <code>main.c</code></p>
+<hr>
+<h2 id="purpose">Purpose</h2>
+<p>Read a force-sensitive resistor, digitise it, and report the value to the hub
+board over UART. The node makes no decisions — it measures and reports. All
+thresholds and display logic live on the hub.</p>
+<hr>
+<h2 id="hardware">Hardware</h2>
+<h3 id="analog-front-end">Analog front end</h3>
+<div class="highlight"><pre><span></span><code>5 V ─ FSR402 ─┬─ R2 (1 kΩ) ─ GND
+              └─► MCP6004 A  (gain 1.5, R3 10k / R4 20k)
+                    └─► Sallen-Key LPF  (36 kΩ, 220 nF / 100 nF)
+                          f_c ≈ 29.8 Hz, Q ≈ 0.74
+                          └─► MCP6004 B  (unity buffer) ─► RA0
+</code></pre></div>
+<p>The FSR and R2 form a divider off the 5 V rail: more force, lower resistance,
+higher voltage. Stage A amplifies ×1.5, the filter band-limits to ~30 Hz as an
+anti-aliasing stage, and stage B buffers the ADC input.</p>
+<h3 id="pins-used">Pins used</h3>
+<table>
+<thead>
+<tr>
+<th>Pin</th>
+<th>Function</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RA0</td>
+<td>ADC input (ANA0), from MCP6004 stage B</td>
+</tr>
+<tr>
+<td>RA2</td>
+<td>STATUS_LED heartbeat output</td>
+</tr>
+<tr>
+<td>RB2</td>
+<td>UART2 TX → J3 pin 1 → hub <code>C2_UART_RX</code> (RA4)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="power-note">Power note</h3>
+<p>The board supplies the Nano's VTG from its own LM7805, so <strong>VOFF is tied to
+GND</strong> on the Nano header to disable the on-board regulator. The barrel jack must
+be connected for the PIC to run — USB alone powers only the debugger.</p>
+<hr>
+<h2 id="peripheral-configuration">Peripheral configuration</h2>
+<table>
+<thead>
+<tr>
+<th>Peripheral</th>
+<th>Setting</th>
+<th>Reason</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Clock</td>
+<td>HFINTOSC, 64 MHz</td>
+<td>No crystal on the board; all timing derives from this</td>
+</tr>
+<tr>
+<td>ADC</td>
+<td>12-bit, V<sub>REF</sub> = VDD, F<sub>OSC</sub>/64</td>
+<td>VDD reference makes the reading ratiometric</td>
+</tr>
+<tr>
+<td>TMR0</td>
+<td>16-bit, F<sub>OSC</sub>/4, 1:2 prescaler, 5 ms</td>
+<td>Produces the 200 Hz sampling tick</td>
+</tr>
+<tr>
+<td>UART2</td>
+<td>115200 8N1, STDIO redirected</td>
+<td>RB1/RB2 are the pins routed to J3; UART1 cannot reach PORTB (PPS restriction)</td>
+</tr>
+</tbody>
+</table>
+<p>Timer arithmetic: F<sub>OSC</sub>/4 = 16 MHz, prescaled to 8 MHz, so 5 ms needs
+40,000 counts — within the 16-bit limit. At 1:1 the maximum period would have
+been 4.096 ms.</p>
+<hr>
+<h2 id="how-the-code-works">How the code works</h2>
+<h3 id="interrupt-paced-main-loop">Interrupt-paced main loop</h3>
+<p>A hardware timer sets a flag; the main loop does the work.</p>
+<div class="highlight"><pre><span></span><code><span class="k">static</span><span class="w"> </span><span class="k">volatile</span><span class="w"> </span><span class="kt">bool</span><span class="w"> </span><span class="n">sample_tick</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">false</span><span class="p">;</span>
+
+<span class="k">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">on_sample_timer</span><span class="p">(</span><span class="kt">void</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">sample_tick</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">true</span><span class="p">;</span>
+<span class="p">}</span>
+</code></pre></div>
+<p>The ISR deliberately does nothing else. Transmitting a line blocks for hundreds
+of microseconds, and doing that inside the interrupt would risk the next tick
+arriving before the previous one returned.</p>
+<p><code>volatile</code> is required: the main loop polls <code>sample_tick</code> without modifying it,
+so an optimising compiler would otherwise cache it in a register and spin
+forever.</p>
+<h3 id="initialisation">Initialisation</h3>
+<div class="highlight"><pre><span></span><code><span class="n">SYSTEM_Initialize</span><span class="p">();</span>
+<span class="n">TMR0_OverflowCallbackRegister</span><span class="p">(</span><span class="n">on_sample_timer</span><span class="p">);</span>
+<span class="n">TMR0_Start</span><span class="p">();</span>
+
+<span class="n">INTCON0bits</span><span class="p">.</span><span class="n">GIEH</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
+<span class="n">INTCON0bits</span><span class="p">.</span><span class="n">GIEL</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
+</code></pre></div>
+<p>Both interrupt bits are needed. TMR0 is a <em>peripheral</em> interrupt, and on PIC18
+that requires a second enable alongside the global one — with <code>IPEN = 0</code>,
+<code>GIEH</code> acts as <code>GIE</code> and <code>GIEL</code> acts as <code>PEIE</code>. Setting only <code>GIEH</code> leaves the
+timer flag setting but the ISR never running.</p>
+<p>Interrupts are enabled last, so nothing fires half-initialised.</p>
+<h3 id="main-loop">Main loop</h3>
+<div class="highlight"><pre><span></span><code><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="n">sample_tick</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">continue</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<span class="n">sample_tick</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">false</span><span class="p">;</span>
+
+<span class="n">accumulator</span><span class="w"> </span><span class="o">+=</span><span class="w"> </span><span class="n">ADC_ChannelSelectAndConvert</span><span class="p">(</span><span class="n">ADC_OUT</span><span class="p">);</span><span class="w">   </span><span class="c1">// every 5 ms</span>
+<span class="n">sample_count</span><span class="o">++</span><span class="p">;</span>
+
+<span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">sample_count</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">SAMPLES_PER_REPORT</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">continue</span><span class="p">;</span><span class="w"> </span><span class="p">}</span><span class="w">   </span><span class="c1">// not yet 20</span>
+
+<span class="n">force</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">accumulator</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="n">SAMPLES_PER_REPORT</span><span class="p">;</span>
+<span class="n">accumulator</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0u</span><span class="p">;</span><span class="w">  </span><span class="n">sample_count</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0u</span><span class="p">;</span>
+
+<span class="n">printf</span><span class="p">(</span><span class="s">"F:%u</span><span class="se">\n</span><span class="s">"</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="kt">unsigned</span><span class="p">)</span><span class="n">force</span><span class="p">);</span><span class="w">                     </span><span class="c1">// every 100 ms</span>
+
+<span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">++</span><span class="n">frame_count</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="mi">5u</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="n">frame_count</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">STATUS_LED_Toggle</span><span class="p">();</span><span class="w"> </span><span class="p">}</span>
+</code></pre></div>
+<p>An early-exit ladder: sample every tick, average every twentieth, report, and
+toggle the heartbeat every fifth report.</p>
+<hr>
+<h2 id="timing">Timing</h2>
+<table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Rate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Timer interrupt / ADC conversion</td>
+<td>200 Hz</td>
+</tr>
+<tr>
+<td>UART line transmitted</td>
+<td>10 Hz</td>
+</tr>
+<tr>
+<td>STATUS_LED toggle</td>
+<td>1 Hz</td>
+</tr>
+</tbody>
+</table>
+<p><strong>200 Hz sampling</strong> — the filter rolls off at ~30 Hz, so Nyquist needs &gt;60 Hz.
+200 Hz gives margin and allows averaging.</p>
+<p><strong>10 Hz reporting</strong> — averaging 20 samples cuts random noise by √20 at no CPU
+cost. More importantly, the hub does blocking LCD writes of several milliseconds
+with only a 2-byte UART FIFO; a faster stream would overrun it and drop lines.</p>
+<p><strong>Overflow safety</strong> — the accumulator is <code>uint32_t</code> because 20 × 4095 = 81,900,
+which exceeds the 65,535 limit of a 16-bit integer.</p>
+<hr>
+<h2 id="why-vdd-as-the-adc-reference">Why VDD as the ADC reference</h2>
+<p>The divider, the op-amp supply and the ADC reference all come from the same 5 V
+rail. Since</p>
+<div class="highlight"><pre><span></span><code>count = 4095 × (V_signal / V_REF)
+</code></pre></div>
+<p>and both terms scale together, regulator drift cancels out. Using the internal
+Fixed Voltage Reference instead would make readings sensitive to supply
+variation.</p>
+<p>Resolution is 5 V ÷ 4095 = <strong>1.22 mV per count</strong>, finer than the FSR's own
+repeatability.</p>
+<hr>
+<h2 id="wire-protocol">Wire protocol</h2>
+<p>The node sends one line type:</p>
+<div class="highlight"><pre><span></span><code>F:&lt;0..4095&gt;\n
+</code></pre></div>
+<p>The hub's parser rejects anything whose second character is not a colon:</p>
+<div class="highlight"><pre><span></span><code><span class="k">if</span><span class="p">(</span><span class="n">line</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="sc">'\0'</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="n">line</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="sc">':'</span><span class="p">)</span><span class="w"> </span><span class="k">return</span><span class="p">;</span>
+</code></pre></div>
+<p>so the format is a single-character key, colon, decimal value, newline. The hub
+identifies the sender by which UART the bytes arrive on, so no board ID is
+transmitted — this node must land on the hub's UART3 (<code>C2_UART_RX</code>, RA4).</p>
+<p>Each character is sent as 10 bits (start + 8 data + stop). A full line is 7
+bytes = 70 bits ≈ 608 µs at 115200 baud, so the link is active about 0.6% of the
+time.</p>
+<p>The hub converts the digits back to an integer and compares against its own
+threshold. No analog processing happens on the hub side.</p>
+<hr>
+<h2 id="limitation-saturation-above-3000-counts">Limitation: saturation above ~3000 counts</h2>
+<p>The ×1.5 gain drives the op-amp into the 5 V rail once the FSR falls below
+roughly 1.5 kΩ.</p>
+<table>
+<thead>
+<tr>
+<th>FSR resistance</th>
+<th>After ×1.5</th>
+<th>ADC count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&gt; 1 MΩ (at rest)</td>
+<td>~0.008 V</td>
+<td>0–10</td>
+</tr>
+<tr>
+<td>30 kΩ</td>
+<td>0.242 V</td>
+<td>~198</td>
+</tr>
+<tr>
+<td>10 kΩ</td>
+<td>0.682 V</td>
+<td>~559</td>
+</tr>
+<tr>
+<td>3 kΩ</td>
+<td>1.88 V</td>
+<td>~1538</td>
+</tr>
+<tr>
+<td>1 kΩ</td>
+<td>3.75 V</td>
+<td>~3072</td>
+</tr>
+<tr>
+<td>500 Ω</td>
+<td>5.00 V</td>
+<td><strong>clipped ≈ 4091</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Counts near 4091 mean "at least this much force," not a measurement. Usable
+linear range is approximately 0–3000 counts.</p>
+<p>Shorting R3 and removing R4 would make stage A a unity buffer and recover the
+full range.</p>
 <h1 id="mcu-code">MCU Code</h1>
 <p>Final MPLAB project files available here:</p>
 <p><a href="../304-final.zip">Download Final MPLAB Project Files</a></p>
